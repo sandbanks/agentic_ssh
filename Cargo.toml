@@ -1,6 +1,6 @@
 [package]
 name = "agentic_ssh"
-version = "0.6.1"
+version = "0.6.2"
 edition = "2024"
 rust-version = "1.96"
 description = "A minimalist, secure engineering primitive for agentic SSH execution and detached background operations."
@@ -9,7 +9,6 @@ keywords = ["mcp", "mcp-server", "ssh", "agent", "claude-code"]
 categories = ["development-tools", "command-line-utilities"]
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/sandbanks/agentic_ssh"
-homepage = "https://github.com/sandbanks/agentic_ssh"
 documentation = "https://docs.rs/agentic_ssh"
 exclude = [
     "demo/*",

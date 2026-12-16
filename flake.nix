@@ -32,7 +32,7 @@
           version = cargoToml.package.version;
           src = ./.;
 
-          cargoHash = "sha256-OX5pU05Ls1mzPeRwZgfgS502cBRmepxSUXf2a3fC4YA=";
+          cargoHash = "sha256-bvX1nmg948v/vt61r0kyY4AuNqpIJoupPIRkJukFrro=";
 
           buildInputs = pkgs.lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
             pkgs.apple-sdk_15
